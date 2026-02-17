@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>EduTech Academy - Twind Version</title>
+    <script src="https://cdn.twind.style" crossorigin></script>
+    <script>
+      // Configuração necessária para o Twind entender a classe 'dark'
+      twind.install({
+        darkMode: 'class' 
+      })
+    </script>
+</head>
+<body class="bg-gray-50 dark:bg-gray-900 font-sans text-gray-800 dark:text-gray-100 transition-colors duration-300">
+    
+    <header class="flex justify-between items-center p-6 bg-white dark:bg-gray-800 shadow-sm px-12 transition-colors">
+        <div class="flex items-center gap-2">
+            <div class="w-8 h-8 bg-blue-600 rounded flex items-center justify-center text-white font-bold"><img src="/images/logo.svg" alt="Logo"></div>
+            <span class="text-xl font-bold text-blue-900 dark:text-blue-400">EduTech Academy</span>
+        </div>
+        <nav class="flex gap-6 text-sm font-medium text-gray-600 dark:text-gray-300">
+            <a href="/Index.html" class="hover:text-blue-600">Home</a>
+            <a href="/Index.html" class="hover:text-blue-600">Cursos</a>
+            <a href="/" class="hover:text-blue-600">Matrícula</a>
+            <a href="#" class="hover:text-blue-600">Sobre</a>
+            <button id="theme-toggle" class="ml-4 p-2 rounded-full hover:bg-gray-100 dark:hover:bg-gray-700 transition">🌙</button>
+        </nav>
+    </header>
+
+    <section class="text-center py-16 px-4">
+        <h1 class="text-4xl font-extrabold text-gray-900 dark:text-white mb-4">Construa Seu Futuro com a EduTech Academy</h1>
+        <p class="text-gray-500 dark:text-gray-400 max-w-2xl mx-auto">Cursos de alta qualidade para impulsionar sua carreira e transformar sua vida profissional.</p>
+    </section>
+
+    <main class="max-w-6xl mx-auto px-4 pb-20">
+        <h2 class="text-2xl font-bold mb-8 dark:text-white">Nossos Cursos</h2>
+
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+            <div class="bg-white dark:bg-gray-800 rounded-lg overflow-hidden shadow-md border border-gray-100 dark:border-gray-700 flex flex-col h-full transition-colors">
+                <img src="/images/fullstack.jpg" alt="Curso" class="w-full h-32 object-cover" />
+                <div class="p-4 flex flex-col flex-grow">
+                    <h3 class="font-bold text-lg mb-2 leading-tight dark:text-white">Desenvolvimento Web Fullstack</h3>
+                    <p class="text-xs text-gray-400 mb-1">📘 120 horas</p>
+                    <p class="text-xs text-gray-400 mb-1">📌 EAD</p>
+                    <button class="w-full bg-blue-600 text-white py-2 rounded-md mt-auto hover:bg-blue-700 transition"><a href="/Paginas/CursoDV.html">Ver detalhes</a></button>
+                </div>
+            </div>
+            <div class="bg-white dark:bg-gray-800 rounded-lg overflow-hidden shadow-md border border-gray-100 dark:border-gray-700 flex flex-col h-full">
+                <img src="/images/data-science.jpg" alt="Curso" class="w-full h-32 object-cover" />
+                <div class="p-4 flex flex-col flex-grow">
+                    <h3 class="font-bold text-lg mb-2 leading-tight dark:text-white">Data Science & Machine Learning</h3>
+                    <p class="text-xs text-gray-400 mb-1">📘 100 horas</p>
+                    <button class="w-full bg-blue-600 text-white py-2 rounded-md mt-auto hover:bg-blue-700 transition"><a href="/Paginas/CursoDT.html">Ver detalhes</a></button>
+                </div>
+            </div>
+            <div class="bg-white dark:bg-gray-800 rounded-lg overflow-hidden shadow-md border border-gray-100 dark:border-gray-700 flex flex-col h-full transition-colors">
+                <img src="/images/marketing.jpg" alt="Curso" class="w-full h-32 object-cover" />
+                <div class="p-4 flex flex-col flex-grow">
+                    <h3 class="font-bold text-lg mb-2 leading-tight">Marketing Digital & SEO</h3>
+                    <p class="text-xs text-gray-400 mb-1">📘 80 horas</p>
+                    <p class="text-xs text-gray-400 mb-1">📌 EAD</p>
+                    <button class="w-full bg-blue-600 text-white py-2 rounded-md mt-auto hover:bg-blue-700 transition"><a href="/Paginas/CursoMk.html">Ver detalhes</a></button>
+                </div>
+            </div>
+
+            <div class="bg-white dark:bg-gray-800 rounded-lg overflow-hidden shadow-md border border-gray-100 dark:border-gray-700 flex flex-col h-full transition-colors">
+                <img src="/images/ux-design.jpg" alt="Curso" class="w-full h-32 object-cover" />
+                <div class="p-4 flex flex-col flex-grow">
+                    <h3 class="font-bold text-lg mb-2 leading-tight">UX/UI Design</h3>
+                    <p class="text-xs text-gray-400 mb-1">📘 90 horas</p>
+                    <p class="text-xs text-gray-400 mb-1">📍 Presencial</p>
+                    <button class="w-full bg-blue-600 text-white py-2 rounded-md mt-auto hover:bg-blue-700 transition"><a href="/Paginas/CursoUX.html">Ver detalhes</a></button>
+                </div>
+            </div>
+        </div>
+            </div>
+
+        <div class="mt-20 flex flex-col md:flex-row gap-12">
+            <div class="flex-1">
+                <h2 class="text-2xl font-bold mb-6 dark:text-white">Matrícula</h2>
+                <div class="bg-white dark:bg-gray-800 p-8 rounded-lg shadow-sm border border-gray-100 dark:border-gray-700 transition-colors">
+                    <h3 class="font-bold mb-6 text-gray-700 dark:text-gray-200">Formulário de Matrícula</h3>
+                    <form class="grid grid-cols-2 gap-x-6 gap-y-4">
+                        <div class="col-span-1">
+                            <label class="block text-sm font-semibold text-blue-900 dark:text-blue-400 mb-1">Nome Completo *</label>
+                            <input type="text" class="w-full border border-gray-200 dark:border-gray-600 p-2.5 rounded-md text-sm bg-gray-50 dark:bg-gray-700 dark:text-white focus:outline-none focus:ring-2 focus:ring-blue-500 transition-all" />
+                        </div>
+                        <div class="col-span-1">
+                            <label class="block text-sm font-semibold text-blue-900 dark:text-blue-400 mb-1">Email *</label>
+                            <input type="email" class="w-full border border-gray-200 dark:border-gray-600 p-2.5 rounded-md text-sm bg-gray-50 dark:bg-gray-700 dark:text-white focus:outline-none focus:ring-2 focus:ring-blue-500 transition-all" />
+                        </div>
+                        <div class="col-span-2 mt-2">
+                            <button class="bg-blue-600 hover:bg-blue-700 text-white px-8 py-3 rounded-md font-bold transition-all shadow-lg active:scale-95">Enviar Matrícula</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </main>
+    
+    <footer class="border-t dark:border-gray-700 py-12 px-12 bg-white dark:bg-gray-800 transition-colors">
+        <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-8 text-center md:text-left">
+            <div>
+                <h4 class="font-bold mb-4 dark:text-white">EduTech Academy</h4>
+                <p class="text-gray-400 text-sm">Transformando carreiras através da educação de qualidade desde 2010.</p>
+            </div>
+            <div>
+                <h4 class="font-bold mb-4 dark:text-white">Contato</h4>
+                <p class="text-gray-500 dark:text-gray-400 text-sm">(11) 99999-9999</p>
+            </div>
+            <div>
+                <h4 class="font-bold mb-4 dark:text-white">Redes Sociais</h4>
+                <div class="flex items-center gap-4 justify-center md:justify-start">
+                    <img src="/images/facebook.svg" alt="facebook" class="w-6 h-6 dark:invert">
+                    <img src="/images/instagram.svg" alt="instagram" class="w-6 h-6 dark:invert"> 
+                </div>  
+            </div>
+        </div>
+    </footer>
+
+    <script src="Script.js"></script>
+</body>
+</html>
